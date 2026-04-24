@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">APP2_25_26</string>
+    <string name="nom_cognom">David Saltiveri Civit</string>
+    <string name="primer_nombre">Primer nombre</string>
+    <string name="segon_nombre">Segon nombre</string>
+    <string name="titol_operacions">Selecciona una operacio</string>
+    <string name="op_suma">Suma (+)</string>
+    <string name="op_resta">Resta (-)</string>
+    <string name="op_multiplicacio">Multiplicacio (*)</string>
+    <string name="op_divisio">Divisio (/)</string>
+    <string name="op_potencia">Potencia (^)</string>
+    <string name="op_mod">Mod</string>
+    <string name="op_combinacions">Combinacions</string>
+    <string name="boto_resultat">Resultat</string>
+    <string name="boto_esborrar">Esborrar</string>
+    <string name="resultat_buit">Resultat</string>
+    <string name="error_camps_obligatoris">Error: emplena els dos camps</string>
+    <string name="error_format_enter">Error: nomes es permeten enters</string>
+    <string name="error_maxim_cinc_digits">Error: maxim 5 digits per nombre</string>
+    <string name="error_sense_operacio">Error: selecciona una operacio</string>
+    <string name="error_divisio_zero">Error: no es pot dividir entre zero</string>
+    <string name="error_mod_zero">Error: no es pot fer mod entre zero</string>
+    <string name="error_exponent">Error: exponent entre 0 i 30</string>
+    <string name="error_combinatoria_negatius">Error: combinacions nomes amb nombres positius</string>
+    <string name="error_combinatoria_ordre">Error: cal que r sigui menor o igual que n</string>
+    <string name="error_combinatoria_limit">Error: en combinacions, n i r han de ser 30 o menys</string>
+</resources>
